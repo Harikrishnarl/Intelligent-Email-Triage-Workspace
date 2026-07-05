@@ -1,0 +1,4 @@
+Priority: High. Topic: System outage or downtime. Resolution: Inform the client that engineering is actively triaging the database infrastructure node. Estimated resolution time is under 45 minutes. Apologize for the operational interruption.
+Priority: High. Topic: Security breach or leaked credentials. Resolution: Advise the user to immediately cycle their authentication keys, clear active sessions, and verify their security logs. Escalate directly to the security incident team.
+Priority: Medium. Topic: Billing discrepancy or refund request. Resolution: Acknowledge the invoice issue. State that the finance department will audit the transaction history within 2 business days.
+Priority: Low. Topic: General feedback or feature request. Resolution: Thank the user for their contribution to our product roadmap. Pass the feature specifications along to the development team.
